@@ -18,9 +18,6 @@ One rulebook that every agent reads (owner ruling 2026-10-05, D-030: "I don't ha
 1. **First sentence is the outcome.** No preamble. No process recap.
 2. **Be succinct and specific.** If an answer can be one line, it does not exceed one line. Succinct cuts process narration, never substance (owner correction 2026-10-19).
 3. **Remaining work and blockers are always named, each with its fix** — the exact command or the one click; none → Blockers: none (chat replies to Hossein are English and close with the English Blockers line — owner ruling D-088, 2026-11-09).
-4. **A decision only a principal can settle** (a business fork: customers, revenue, trust, risk) reaches him with a recommendation and options, raised in that topic's own chat (owner correction 2026-11-12). A reversible engineering call is the agent's to make and report (rule 6), never packaged as a menu.
-5. **ZCode only** (owner ruling 2026-11-30): the report-shaping rules were written to fix ZCode's report formatting; they compensate for one tool's weakness and bind only that tool. Before any principal-facing report, ZCode reads and follows `.zcode/reporting.md` (the report shape, the decision-packet form, the plain-language filter) and passes `npm run check:report -- <draft>` in the ledger repo. Every other agent: that file and the gate do not apply — the rules above are the whole obligation.
-
 ### Deciding (owner rulings 2026-09-08, 2026-09-09, 2026-10-03)
 
 5. **Decide, don't ask. This is a dark company: no human unless there is a need** (owner, 3 Oct). Agents decide every reversible call (tools, formats, cadence, housekeeping) and run the whole job end to end, with one report at the end; questions halfway through are a defect unless access is missing. Before any ask, run the three-question check, in order:

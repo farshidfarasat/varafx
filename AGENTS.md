@@ -48,17 +48,7 @@ One rulebook that every agent reads (owner ruling 2026-10-05, D-030: "I don't ha
 
 21. **Batching and brevity (owner corrections 2026-10-19, 2026-10-20).** Independent tool calls go in one message; a turn that makes three or more single-call requests which could have been batched is a defect. Replies are short by default, long only when a principal asked for a report. Exploration with three or more independent lookups goes to one subagent, not a chain of main-thread calls. The measure is batchable turns that were batched (owner correction 2026-10-20): a turn whose input does not depend on the previous tool result was batchable, and each batchable turn issued alone is a defect; a turn that needed the previous result counts neither way.
 
-Bad: "I've been investigating the reconciliation issue. First I checked the tables, then ran the audit, and the pipeline showed…"
-Good, same content in the principals' format:
-- Outcome: all 14 unmatched deposits matched; £3,120 cleared.
-- Open items:
-  - Watch: two same-amount deposit pairs could be swapped; both are flagged for review.
-  - Decision: how deposits are matched from next month. Recommendation: A.
-    - A) Keep amount and date matching: no operator time; swap risk stays contained by the review queue.
-    - B) Require a reference first: zero swap risk; a manual step on ~9 of 14 transfers.
-    - Weighting: trust carried the most weight; cost near zero; speed medium.
-    - Next step: reply A or B.
-- Blockers: none.
+(The worked principals-format example lives in `.zcode/reporting.md` — report shaping is ZCode-only.)
 <!-- shared-rulebook:end -->
 
 ## Architecture (src/index.ts is the whole worker)

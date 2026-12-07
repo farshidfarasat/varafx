@@ -120,7 +120,7 @@ Recurrence of a mistake that a rule already covers is a **discoverability** defe
 | Acquiring or claiming a new skill / standing habit | [`harness/craft/agent-skill-learning.md`](harness/craft/agent-skill-learning.md) | `agent-skill-learning` |
 | After fail + learning / exam Pass (original owner job still open) | [`harness/craft/agent-skill-learning.md`](harness/craft/agent-skill-learning.md) + [`harness/craft/failure-stuck-loop-learning.md`](harness/craft/failure-stuck-loop-learning.md) | `assertPostLearningOwnerTaskRedo` |
 | Before starting any substantive task (one-batch inventory: skills/tools/access/info/test data; seek current best practices for externals; then run to completion) | [`harness/craft/pre-task-readiness.md`](harness/craft/pre-task-readiness.md) | `pre-task-readiness` |
-| Assigning a model to a slice of work, or claiming a review/audit done | [`harness/craft/model-weight-routing.md`](harness/craft/model-weight-routing.md) | `model-weight-routing` |
+| Assigning a model to a slice of work, or claiming a review/audit done | [`harness/craft/task-weight-routing.md`](harness/craft/task-weight-routing.md) | `task-weight-routing` |
 | Product/strategy SoT or a money-moving bet | [`harness/craft/outcome-chain.md`](harness/craft/outcome-chain.md) | `outcome-chain` |
 | High-impact act (money write/claim, tenancy, production side effect, new rule/habit, irreversible ops) | [`harness/craft/second-order-thinking.md`](harness/craft/second-order-thinking.md) | `second-order-thinking` |
 | Attended ship of a change (push to a shared branch, PR merge, release) — the independent-review trace | [`harness/craft/independent-review-before-ship.md`](harness/craft/independent-review-before-ship.md) | `independent-review-before-ship` |

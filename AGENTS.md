@@ -26,6 +26,8 @@ One shared rulebook across Kimi, Claude, ZCode and OpenCode (D-030). Full dated 
 - Full battery (required for unattended main push and run on every PR): `npm run self-verify`.
 
 ## Working protocol
+- **Route model strength to task weight (shared harness update, 2026-12-26):** mechanical work (search, format, boilerplate) → light model; bounded implementation with a named test → medium model; judgment, architecture, ambiguous root-cause, money/security paths and every review/audit → strongest model available this turn. A lane is a model **in a harness**: name both with any lane you pick, and prefer a harness for the same model only when a timed run on your own sample measured it faster. Never switch an active coding thread's model mid-task.
+- **Independent review comes from another maker (cross-vendor rule):** an attended ship's reviewer is a separate session on another vendor's model, never the author's own model or vendor — an author on a Kimi model is reviewed by GLM, an author on a GLM model by Kimi; an author on any other model takes either lane, never its own maker. A light-model pass is not a review.
 
 - Multi-step cross-session goals: claim in `docs/memory/open-jobs.md` (join a live claim or pick another). Small tasks do not need a claim or a plan file.
 - Commit with explicit file paths (never stage unrelated files). Pre-save governance checks run when governance files are staged and run fully in CI self-verify.
